@@ -318,7 +318,7 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/5b62311673e3dd08a3f9b7bed874623ea0cbfa6b/Dreamerol-Leaderboard-08-Dec-26.png"
+    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/486c1ea6f94163f04f5c2ae5456c34bcc0fd2cf2/Dreamerol-Leaderboard-08-Dec-2026.png"
     alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
     width="90%"
   >

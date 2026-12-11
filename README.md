@@ -183,27 +183,28 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 </div>
 
+
+
 <br>
 
-<div align="center" style="max-width:800px; margin:auto; text-align:center;">
+
+
+
+<div align="center">
+
 
 <h2>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
+AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
 
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ)
+Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
 
-𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝗲𝗱 𝗶𝗻 𝗵𝗼𝘄 𝘀𝗶𝗺𝗽𝗹𝗲 𝗶𝗱𝗲𝗮𝘀 𝗯𝗲𝗰𝗼𝗺𝗲 𝗿𝗲𝗹𝗶𝗮𝗯𝗹𝗲 𝘀𝘆𝘀𝘁𝗲𝗺𝘀 —  
-𝘁𝗵𝗿𝗼𝘂𝗴𝗵 𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲, 𝗹𝗼𝗴𝗶𝗰, 𝗰𝗼𝗻𝘀𝘁𝗿𝗮𝗶𝗻𝘁𝘀 𝗮𝗻𝗱 𝗱𝗲𝗹𝗶𝗯𝗲𝗿𝗮𝘁𝗲 𝗲𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴.
+Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving <strong>AI workflows, data pipelines, feature engineering, and production-oriented software components</strong>. Focused on building scalable and maintainable systems through sound engineering principles.<br><br>
 
-𝗙𝗼𝗰𝘂𝘀𝗲𝗱 𝗼𝗻 𝗯𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗳𝗿𝗼𝗺 𝗳𝘂𝗻𝗱𝗮𝗺𝗲𝗻𝘁𝗮𝗹𝘀 𝘁𝗼 𝘀𝘆𝘀𝘁𝗲𝗺𝘀 —  
-𝗮𝗰𝗿𝗼𝘀𝘀 𝘀𝗼𝗳𝘁𝘄𝗮𝗿𝗲, 𝗱𝗮𝘁𝗮, 𝗮𝗹𝗴𝗼𝗿𝗶𝘁𝗵𝗺𝘀 𝗮𝗻𝗱 𝗮𝗽𝗽𝗹𝗶𝗲𝗱 𝗺𝗮𝗰𝗵𝗶𝗻𝗲 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴.
-
-<b>𝗧𝗵𝗶𝗻𝗸 𝗱𝗲𝗲𝗽𝗹𝘆. 𝗕𝘂𝗶𝗹𝗱 𝘄𝗶𝘁𝗵 𝗶𝗻𝘁𝗲𝗻𝘁.</b>
-
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
 </h2>
 
 </div>
-
-
 
 
 

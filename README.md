@@ -168,6 +168,13 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+<br> <br>
+
+
+
+
+
+
 <!-- GITSCORE GLOBAL RECOGNITION -->
 
 

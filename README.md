@@ -316,6 +316,65 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 <h1 align="center">
+  ✅ <a href="https://github.com/Dreamerol/ALLSTATS"
+       title="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
+    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 • 𝗦𝗪𝗘 ∫ 𝗗𝗔𝗧𝗔 & 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜/𝗠𝗟</b>
+  </a>
+</h1>
+
+<div align="center">
+
+  <h1>
+    <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
+  </h1>
+
+  <h1>∫ Data → Systems</h1>
+
+</div>
+
+
+
+
+
+<br>
+
+
+
+
+
+<div align="center">
+
+
+<h2>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ). AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
+
+Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
+
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
+</h2>
+
+</div>
+
+
+
+
+
+
+
+
+<br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+<h1 align="center">
  🔥 <a href="https://github.com/Dreamerol/PORTFOLIO"
      title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineer, Sofia"
      aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">
@@ -372,62 +431,6 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 
-
-
-
-
-
-
-<br><br><br>
-
-
-
-
-
-
-
-
-
-
-<h1 align="center">
-  ✅ <a href="https://github.com/Dreamerol/ALLSTATS"
-       title="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
-    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 • 𝗦𝗪𝗘 ∫ 𝗗𝗔𝗧𝗔 & 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜/𝗠𝗟</b>
-  </a>
-</h1>
-
-<div align="center">
-
-  <h1>
-    <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
-  </h1>
-
-  <h1>∫ Data → Systems</h1>
-
-</div>
-
-
-
-
-
-<br>
-
-
-
-
-
-<div align="center">
-
-
-<h2>
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ). AI / Machine Learning Engineer · <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a> · FMI Mathematics Competition Laureate — Exam-free Admission (2024)<br><br>
-
-Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
-
-Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
-</h2>
-
-</div>
 
 
 

@@ -168,7 +168,9 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
 <br> <br>
+
 
 
 
@@ -303,7 +305,8 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-<br><br>
+
+<br><br><br>-
 
 
 
@@ -432,11 +435,7 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 
 
 
-<br><br>
-
-
-
-
+<br><br><br>-
 
 
 

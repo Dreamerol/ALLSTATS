@@ -340,6 +340,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
 <div align="center">
   
 <h2>
@@ -349,6 +350,9 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 </h2>
 
 </div>
+
+
+
 
 
 

@@ -169,7 +169,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-<br> <br>  
+<br> <br>  <br>  
 
 
 
@@ -301,6 +301,10 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 ---
+
+
+
+
 
 
 

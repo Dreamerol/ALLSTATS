@@ -447,8 +447,6 @@ alt="Mihaela Koseva (Михаела Косева), Sofia University (Софий�
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
 
 
-
-
 <div align="center">
 
 <p style="font-size:10px; line-height:1.6; letter-spacing:0.2px;">

@@ -180,15 +180,14 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
 <!-- GITSCORE GLOBAL RECOGNITION -->
 
 
 
 <h1 align="center">
- 🌍    <a 
-     title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">
-      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  
+ 🌍    <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol" aria-label="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol">
+      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧 • 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  
 </h1>
 
 
@@ -196,14 +195,8 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 <h1 align="center">
-      🏆  <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 · GitScore Leaderboard</a>
+      🏆  <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol" aria-label="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol">#𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 • 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗟𝗘𝗔𝗗𝗘𝗥𝗕𝗢𝗔𝗥𝗗</a>
 </h1>
-
-
-
-
-</div>
 
 
 
@@ -219,9 +212,11 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/486c1ea6f94163f04f5c2ae5456c34bcc0fd2cf2/Dreamerol-Leaderboard-08-Dec-2026.png"
-    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol"
     width="90%"
+    loading="lazy" decoding="async"
   >
+</div>
   
 
 
@@ -240,9 +235,11 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/730295ebf0631d0f509b98b661f8d63c7bf15cfc/Dreamerol-08-Dec-2026.png"
-    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol"
     width="90%"
+    loading="lazy" decoding="async"
   >
+</div>
 
 
 
@@ -258,8 +255,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 <h1 align="center">
- 👉     <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
-     title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">𝗩𝗜𝗘𝗪 𝗟𝗜𝗩𝗘 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 - 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟</a>
+ 👉     <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">𝗩𝗜𝗘𝗪 𝗟𝗜𝗩𝗘 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 • 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟</a>
 </h1>
 
 
@@ -275,7 +271,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 <h1 align="center">
- ⭐     <a title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</a>
+ ⭐     <span>Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</span>
 </h1>
 
 
@@ -287,10 +283,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-<h2 align="center">
-        <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</a>
-</h2>
+
 
 
 
@@ -299,6 +292,10 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 <!-- END GITSCORE GLOBAL RECOGNITION -->
+
+
+
+
 
 
 

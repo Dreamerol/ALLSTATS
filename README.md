@@ -270,18 +270,12 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
+
+
 <h1 align="center">
- ⭐     <span>Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</span>
+ ⭐     <span>Score: 930 / 1000 • Grade: S+ • 08 Dec 2026</span>
 </h1>
-
-
-
-
-
-
-
-
-
 
 
 

@@ -19,11 +19,6 @@
 
 
 
-
-<br>
-
-<br>
-
 <br>
 
 
@@ -44,19 +39,6 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-<br>
-
 
 
 

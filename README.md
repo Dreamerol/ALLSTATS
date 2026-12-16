@@ -181,6 +181,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
 <!-- GITSCORE GLOBAL RECOGNITION -->
 
 
@@ -244,8 +245,6 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-
-<br>
 <br>
 <br>
 
@@ -270,13 +269,9 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-
-
-
 <h1 align="center">
  ⭐     <span>Score: 930 / 1000 • Grade: S+ • 08 Dec 2026</span>
 </h1>
-
 
 
 
@@ -292,9 +287,19 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
+
+
+
+
+
 <h2 align="center">
         <span>A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</span>
 </h2>
+
+
+
+
 
 
 

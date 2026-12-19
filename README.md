@@ -309,13 +309,12 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-
-
-
-<div align="center">
-
-
-# ✅ <a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥</a>
+<h1 align="center">
+  ✅ <a href="https://github.com/Dreamerol/ALLSTATS"
+       title="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
+    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗔𝗜/𝗠𝗟 • 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥</b>
+  </a>
+</h1>
 
 </div>
 
@@ -329,6 +328,8 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
   <h1>∫ Data → Systems</h1>
 
 </div>
+
+
 
 
 

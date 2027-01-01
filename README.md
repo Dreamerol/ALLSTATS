@@ -248,9 +248,11 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 <h1 align="center">
   <a href="https://github.com/Dreamerol">
-    <sub>17K+ CONTRIBUTIONS • 15.3K+ COMMITS</sub>
+    17K+ CONTRIBUTIONS • 15.3K+ COMMITS</>
   </a>
 </h1>
+
+
 <br>
 
 

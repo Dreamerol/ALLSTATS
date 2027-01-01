@@ -243,9 +243,9 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 <h1>🟩 GITHUB CONTRIBUTION ACTIVITY</h1>
 
-<h2 align="center">
+<h1 align="center">
   <sub>17K+ CONTRIBUTIONS • OPEN-SOURCE DEVELOPMENT</sub>
-</h2>
+</h1>
 
 
 <br>

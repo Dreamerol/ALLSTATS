@@ -245,14 +245,14 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 <div align="center">
 
   <h1 align="center">
-    🟩 <a href="https://github.com/Dreamerol"
+    🟩 <a href="https://github.com/Dreamerol/ALLSTATS"
       title="Mihaela Koseva (Михаела Косева) • GitHub Activity 2026">
       𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬 • 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔
     </a>
   </h1>
 
   <h1 align="center">
-    ✨ <a href="https://github.com/Dreamerol"
+    ✨ <a href="https://github.com/Dreamerol/ALLSTATS"
       title="Mihaela Koseva (Михаела Косева) • 17K+ GitHub Contributions • Dreamerol">
       𝟭𝟳𝗞+ 𝗚𝗜𝗧𝗛𝗨𝗕 𝗖𝗢𝗡𝗧𝗥𝗜𝗕𝗨𝗧𝗜𝗢𝗡𝗦 • 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟
     </a>
@@ -260,10 +260,18 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 </div>
 
+
+
+
+
+
 <br><br>
 
+
+
+
 <div align="center">
-  <a href="https://github.com/Dreamerol">
+  <a href="https://github.com/Dreamerol/ALLSTATS">
     <img
       src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Mihaela-Koseva-Github.jpg"
       alt="GitHub contribution activity of Mihaela Koseva (Михаела Косева), Dreamerol"
@@ -285,6 +293,9 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
+
+<br>
 <br>
 <br>
 

@@ -297,7 +297,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/730295ebf0631d0f509b98b661f8d63c7bf15cfc/Dreamerol-08-Dec-2026.png"
+    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/b2a17abf3a98b1b0802ccfd7b1ef7511e7a351a6/MIHAELA-KOSEVA-GITHUB-2026.jpg"
     alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol"
     width="90%"
     loading="lazy" decoding="async"

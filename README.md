@@ -228,6 +228,44 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
+
+
+
+<br><br>
+
+
+
+
+<!-- GITHUB CONTRIBUTION ACTIVITY -->
+
+<div align="center">
+
+<h1>🟩 GITHUB CONTRIBUTION ACTIVITY</h1>
+
+<a href="https://github.com/Dreamerol" target="_blank" rel="noopener noreferrer">
+  <img
+    src="YOUR_GITHUB_CONTRIBUTION_IMAGE_URL"
+    width="90%"
+    alt="Mihaela Koseva – GitHub contribution graph showing coding activity and contributions"
+    title="Mihaela Koseva | GitHub Contributions | Dreamerol"
+    loading="lazy"
+    decoding="async"
+  />
+</a>
+
+</div>
+
+<!-- END GITHUB CONTRIBUTION ACTIVITY -->
+
+<br><br>
+
+
+
+
+
+
+
+
 <div align="center">
   <a href="https://github.com/Dreamerol" target="_blank" rel="noopener noreferrer">
     <img

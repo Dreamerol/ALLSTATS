@@ -242,12 +242,16 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
   
 <h1 align="center">
   🟩  <a href="https://github.com/Dreamerol">
-    GITHUB ACTIVITY 2026
+
+   title="Mihaela Koseva (Михаела Косева) • GitHub Profile • Software Engineer • AI Engineer"
+      aria-label="Mihaela Koseva (Михаела Косева) – GitHub Profile, Software Engineering and Applied AI"
+      
+   GITHUB ACTIVITY 2026
   </a>
 </h1>
 
 <h1 align="center">
-  <a href="https://github.com/Dreamerol">
+💫  <a href="https://github.com/Dreamerol">
     17K+ CONTRIBUTIONS</>
   </a>
 </h1>

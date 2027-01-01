@@ -227,12 +227,6 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-<br>
-<br>
-
-
-
-
 
 <div align="center">
   <a href="https://github.com/Dreamerol" target="_blank" rel="noopener noreferrer">
@@ -298,37 +292,6 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 <h2 align="center">
         <span>A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</span>
 </h2>
-
-
-
-
-
-
-
-<br>
-<br><br>
-
-
-
-
-
-
-
-
-<div align="center">
-  <a href="https://github.com/Dreamerol" target="_blank" rel="noopener noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/b2a17abf3a98b1b0802ccfd7b1ef7511e7a351a6/MIHAELA-KOSEVA-GITHUB-2026.jpg"
-      alt="Mihaela Koseva (Михаела Косева) — Software Engineer, AI Engineer & Applied Machine Learning Engineer | Software Engineering, Sofia University | Artificial Intelligence, Machine Learning, Data Science, Backend Engineering, REST API Development | Python, C++, Java, SQL | Sofia, Bulgaria | Dreamerol"
-      title="Mihaela Koseva | Software Engineer & AI Engineer | Sofia University | Sofia, Bulgaria"
-      width="100%"
-      loading="lazy"
-      decoding="async"
-    >
-  </a>
-</div>
-
-
 
 
 

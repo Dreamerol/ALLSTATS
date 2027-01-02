@@ -292,7 +292,7 @@ alt="Mihaela Koseva • Software Engineering Technology Stack • Python • C++
 
 
 
-
+<br>
 <br>
 <br>
 <br>
